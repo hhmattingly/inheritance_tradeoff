@@ -69,7 +69,7 @@ def fig2resp():
     rhos_dense = 1.0 - rates / 2.0
     exact = np.zeros((len(eps_list), len(rhos_dense)))
     for j, r in enumerate(rhos_dense):
-        # narrow kernels for slow modes need a finer grid (801 points agree with 1601
+        # narrow offspring distributions for slow modes need a finer grid (801 points agree with 1601
         # to 1e-4 at tau_1 = 50)
         g = m.Grid(r, M=801 if rates[j] < 0.2 else 401)
         for i, e in enumerate(eps_list):

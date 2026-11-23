@@ -96,7 +96,7 @@ def steady_closed(eps, rho):
 # --------------------------------------------------------------------------
 
 class Grid:
-    """Discretized kernel and generators for the expected density.
+    """Discretized offspring distribution and generators for the expected density.
 
     Densities are stored as masses per grid cell; divide by dx for a density.
     """
