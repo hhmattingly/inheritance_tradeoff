@@ -270,8 +270,7 @@ def fig2(out=None, height=3.05):
 
 def fig3(out=None, height=3.3):
     """(a) growth rate over one cycle in the periodic state, s = +x and -x
-    alternating every T = 20, for tau_1 below, at, and above the optimum; markers on
-    the right edge give the cycle averages; (b) cycle-averaged growth rate against
+    alternating every T = 20, for tau_1 below, at, and above the optimum; (b) cycle-averaged growth rate against
     tau_1, with dots at the relaxation times of (a)."""
     da = np.load(ensure("fig3a"))
     dc = np.load(ensure("fig2c"))

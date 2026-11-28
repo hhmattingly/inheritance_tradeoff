@@ -65,17 +65,17 @@ T_STAR = brentq(lambda t: t - np.tanh(2 * t / (2 - t * t)), 0.5, 0.99)
 
 
 def tau_opt(T):
-    """Optimal relaxation time, Eq. (28) of the main text, to O(1)."""
+    """Optimal relaxation time tau* of the main text (long epochs), to O(1)."""
     t = T_STAR
     return (2 - t * t) / (4 * t) * T + (2 - t * t) / (2 * (3 * t * t - 2))
 
 
 # --------------------------------------------------------------------------
-# Beyond weak selection, s(x) = x (SI v3, Sec. III B; third cumulant neglected)
+# Beyond weak selection, s(x) = x (SM, Sec. III B; third cumulant neglected)
 # --------------------------------------------------------------------------
 
 def alpha_coef(rho):
-    """alpha = tau_1 - 2 tau_2 + 2 = 2 - 1/(2(1 + rho)), Eq. (alpha) of SI v3."""
+    """alpha = tau_1 - 2 tau_2 + 2 = 2 - 1/(2(1 + rho)), Eq. (alpha) of the SM."""
     return 2.0 - 1.0 / (2.0 * (1.0 + rho))
 
 
