@@ -3,7 +3,11 @@ Code to run simulations and generate figures for the manuscript "Speed–respons
 
 ## Requirements
 
-Python 3 with numpy, scipy, and matplotlib (tested with Python 3.14, numpy 2.5, scipy 1.18, matplotlib 3.11).
+Python 3 with numpy, scipy, and matplotlib (tested with Python 3.14, numpy 2.5, scipy 1.18, matplotlib 3.11). Install them with
+
+```
+pip install -r requirements.txt
+```
 
 ## Usage
 
