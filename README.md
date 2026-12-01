@@ -1,5 +1,5 @@
 # inheritance_tradeoff
-Code to run simulations and generate figures for the manuscript "Speed–response trade-off in non-genetic adaptation of a continuous phenotype."
+Code to run simulations and generate figures for the manuscript "Speed–response trade-off in non-genetic adaptation of a continuous phenotype" ([arXiv:2611.38862](https://arxiv.org/abs/2611.38862)).
 
 ## Requirements
 
@@ -30,3 +30,16 @@ The data are saved in `data/<part>.npz` and reused: `make_figures.py` computes o
 - `figures/`: Figs. 1-3 of the main text.
 
 The methods are described in the Supplemental Material, section "Numerical methods".
+
+## Citation
+
+```bibtex
+@misc{Mattingly2026,
+  author        = {Mattingly, Henry},
+  title         = {Speed--response trade-off in non-genetic adaptation of a continuous phenotype},
+  year          = {2026},
+  eprint        = {2611.38862},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2611.38862}
+}
+```
